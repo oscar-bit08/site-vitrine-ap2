@@ -1,0 +1,9 @@
+<!-- Illustration de la page d'accueil : un vélo sur un fond de couleur -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" rx="20" fill="#ffe0b2"/>
+  <circle cx="110" cy="160" r="55" fill="none" stroke="#37474f" stroke-width="10"/>
+  <circle cx="290" cy="160" r="55" fill="none" stroke="#37474f" stroke-width="10"/>
+  <polyline points="110,160 180,80 250,160 290,160 260,70 180,80" fill="none" stroke="#ff7043" stroke-width="12" stroke-linejoin="round"/>
+  <line x1="180" y1="80" x2="170" y2="60" stroke="#37474f" stroke-width="10" stroke-linecap="round"/>
+  <line x1="150" y1="60" x2="190" y2="60" stroke="#37474f" stroke-width="10" stroke-linecap="round"/>
+</svg>
