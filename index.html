@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!-- lang="fr" : indique aux navigateurs et à Google que la page est en français -->
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <!-- Indispensable pour un site responsive (adapté au mobile) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO : titre unique pour chaque page (environ 50 à 60 caractères) -->
+  <title>Atelier Roue Libre - Réparation et entretien de vélos à Lyon</title>
+  <!-- SEO : description affichée sous le titre dans les résultats Google (environ 150 caractères) -->
+  <meta name="description" content="Atelier Roue Libre répare et entretient votre vélo à Lyon : révision, crevaison, freins, vitesses. Devis gratuit et réparation rapide.">
+
+  <link rel="stylesheet" href="style.css">
+  <!-- Petite icône affichée dans l'onglet du navigateur -->
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- ===== EN-TÊTE : logo + menu de navigation (identique sur toutes les pages) ===== -->
+  <header>
+    <a href="index.html" class="logo">
+      <!-- SEO / accessibilité : l'attribut alt décrit l'image -->
+      <img src="images/logo.svg" alt="Logo Atelier Roue Libre" width="60" height="30">
+      Atelier Roue Libre
+    </a>
+    <!-- <nav> : balise sémantique pour le menu principal -->
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- <main> : contenu principal de la page -->
+  <main>
+
+    <!-- Bandeau d'accueil -->
+    <section class="hero">
+      <div>
+        <!-- Un seul H1 par page : c'est le titre principal pour Google -->
+        <h1>Votre vélo réparé en 48 h à Lyon</h1>
+        <p>Atelier Roue Libre entretient et répare tous les vélos : ville, route, VTT et vélos électriques.</p>
+        <!-- Bouton qui mène vers la page Services -->
+        <a href="services.html" class="bouton">Voir nos services</a>
+      </div>
+      <img src="images/atelier.svg" alt="Illustration d'un vélo réparé par l'atelier" width="400" height="250">
+    </section>
+
+    <!-- Section des avantages -->
+    <section>
+      <!-- H2 : sous-titre de section -->
+      <h2>Pourquoi choisir notre atelier ?</h2>
+
+      <!-- Grille de 3 blocs (mise en page avec CSS Grid) -->
+      <div class="grille">
+        <article class="carte">
+          <!-- H3 : titre de chaque bloc -->
+          <h3>⏱️ Rapide</h3>
+          <p>La plupart des réparations sont faites en moins de 48 heures.</p>
+        </article>
+        <article class="carte">
+          <h3>💶 Devis gratuit</h3>
+          <p>Vous connaissez le prix avant toute intervention, sans surprise.</p>
+        </article>
+        <article class="carte">
+          <h3>♻️ Local et durable</h3>
+          <p>Nous réparons plutôt que remplacer, pour faire durer votre vélo.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== PIED DE PAGE : liens légaux obligatoires (RGPD) ===== -->
+  <footer>
+    <p>© 2026 Atelier Roue Libre - entreprise fictive (projet BTS SIO)</p>
+    <p>
+      <a href="legal.html#mentions">Mentions légales</a> |
+      <a href="legal.html#confidentialite">Politique de confidentialité</a>
+    </p>
+  </footer>
+
+  <!-- Script commun : bandeau d'information RGPD + validation du formulaire -->
+  <script src="script.js"></script>
+</body>
+</html>
