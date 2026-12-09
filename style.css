@@ -1,0 +1,272 @@
+/* =========================================================
+   STYLE DU SITE VITRINE - ATELIER ROUE LIBRE
+   - Flexbox : pour aligner des éléments sur une ligne (en-tête, menu)
+   - Grid    : pour faire des grilles de cartes (avantages, services)
+   - Media query en bas du fichier : adaptation au mobile (responsive)
+   ========================================================= */
+
+/* --- Réglages de base --- */
+* {
+  box-sizing: border-box;            /* La largeur d'un bloc inclut son padding et sa bordure */
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #263238;                    /* Gris très foncé : bon contraste (accessibilité) */
+  background-color: #fafafa;
+  line-height: 1.5;                  /* Interligne confortable pour la lecture */
+}
+
+/* Les images ne dépassent jamais de leur conteneur (important sur mobile) */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Tailles des titres : chaque niveau est nettement plus grand que le suivant */
+h1 {
+  font-size: 40px;
+}
+
+h2 {
+  font-size: 26px;
+}
+
+h3 {
+  font-size: 20px;
+}
+
+a {
+  color: #bf360c;                   /* Orange foncé : assez contrasté sur fond clair */
+}
+
+/* --- En-tête (Flexbox) --- */
+header {
+  display: flex;
+  justify-content: space-between;    /* Logo à gauche, menu à droite */
+  align-items: center;               /* Centré verticalement */
+  flex-wrap: wrap;                   /* Passe à la ligne si l'écran est étroit */
+  gap: 10px;
+  padding: 15px 30px;
+  background-color: #263238;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;             /* On enlève le soulignement du lien */
+}
+
+nav {
+  display: flex;
+  gap: 20px;                         /* Espace entre les liens du menu */
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Au survol, on souligne le lien pour montrer qu'il est cliquable */
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* --- Contenu principal --- */
+main {
+  max-width: 1000px;
+  margin: 0 auto;                    /* Centré */
+  padding: 30px 20px;
+}
+
+/* --- Bandeau d'accueil (Flexbox) --- */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-top: 0;
+}
+
+/* --- Bouton --- */
+.bouton {
+  display: inline-block;
+  background-color: #bf360c;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 16px;
+  cursor: pointer;                   /* Curseur "main" au survol */
+}
+
+.bouton:hover {
+  background-color: #8c2a0a;         /* Un peu plus foncé au survol */
+}
+
+/* --- Grille de cartes (CSS Grid) --- */
+.grille {
+  display: grid;
+  /* Autant de colonnes que possible, chacune d'au moins 250px */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.carte {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Offre mise en avant : bordure orange */
+.carte-vedette {
+  border: 3px solid #bf360c;
+}
+
+.prix {
+  font-size: 30px;
+  font-weight: bold;
+  color: #bf360c;
+  margin: 0;
+}
+
+/* --- Formulaire de contact --- */
+form {
+  display: flex;
+  flex-direction: column;            /* Les champs sont empilés verticalement */
+  max-width: 500px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+label {
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  padding: 8px;
+  font-size: 16px;                   /* 16px minimum évite le zoom automatique sur iPhone */
+  border: 1px solid #90a4ae;
+  border-radius: 4px;
+  font-family: Arial, sans-serif;
+}
+
+/* Champ en erreur : bordure rouge (classe ajoutée par le JavaScript) */
+.champ-invalide {
+  border: 2px solid #c62828;
+}
+
+/* Message d'erreur sous un champ */
+.erreur {
+  color: #c62828;
+  font-size: 14px;
+}
+
+/* Ligne "case à cocher + texte" */
+.case-a-cocher {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.case-a-cocher label {
+  margin-top: 0;
+  font-weight: normal;
+}
+
+form button {
+  margin-top: 20px;
+}
+
+/* Petit texte d'information RGPD dans le formulaire */
+.info-rgpd {
+  font-size: 14px;
+  background-color: #eceff1;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+/* Message vert quand le formulaire est envoyé */
+#message-succes {
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+/* --- Pages légales : texte plus étroit pour être lisible --- */
+.texte-legal {
+  max-width: 750px;
+}
+
+/* --- Pied de page --- */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #eceff1;
+  font-size: 14px;
+}
+
+/* =========================================================
+   BANDEAU D'INFORMATION RGPD
+   Il est créé par le JavaScript et reste collé en bas de l'écran.
+   ========================================================= */
+#bandeau-rgpd {
+  position: fixed;                   /* Reste au même endroit même si on fait défiler */
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #263238;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+#bandeau-rgpd p {
+  margin: 0;
+}
+
+#bandeau-rgpd a {
+  color: #ffccbc;                    /* Orange clair : lisible sur le fond foncé */
+}
+
+/* =========================================================
+   RESPONSIVE : règles appliquées seulement sur petit écran
+   (largeur inférieure ou égale à 700px, donc téléphones)
+   ========================================================= */
+@media (max-width: 700px) {
+  /* Le bandeau d'accueil passe en colonne : texte au-dessus, image en dessous */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  /* En-tête : logo et menu centrés l'un sous l'autre */
+  header {
+    justify-content: center;
+    padding: 15px;
+  }
+}
