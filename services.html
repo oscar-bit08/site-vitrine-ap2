@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO : titre et description propres à cette page -->
+  <title>Nos services de réparation vélo - Atelier Roue Libre</title>
+  <meta name="description" content="Découvrez les tarifs de l'Atelier Roue Libre : réparation de crevaison, révision complète, réglage des freins et des vitesses.">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- En-tête identique à la page d'accueil -->
+  <header>
+    <a href="index.html" class="logo">
+      <img src="images/logo.svg" alt="Logo Atelier Roue Libre" width="60" height="30">
+      Atelier Roue Libre
+    </a>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Titre principal unique de la page -->
+    <h1>Nos services et tarifs</h1>
+    <p>Tous nos prix incluent la main-d'œuvre. Les pièces sont facturées en plus si besoin.</p>
+
+    <!-- Grille des services : chaque service est un <article> -->
+    <section class="grille">
+
+      <article class="carte">
+        <h2>Réparation crevaison</h2>
+        <p class="prix">15 €</p>
+        <ul>
+          <li>Démontage de la roue</li>
+          <li>Réparation ou changement de chambre à air</li>
+          <li>Vérification de la pression</li>
+        </ul>
+        <!-- Le lien emmène vers le formulaire de contact -->
+        <a href="contact.html" class="bouton">Demander un rendez-vous</a>
+      </article>
+
+      <article class="carte">
+        <h2>Réglage freins et vitesses</h2>
+        <p class="prix">25 €</p>
+        <ul>
+          <li>Réglage des freins avant et arrière</li>
+          <li>Réglage du dérailleur</li>
+          <li>Graissage de la chaîne</li>
+        </ul>
+        <a href="contact.html" class="bouton">Demander un rendez-vous</a>
+      </article>
+
+      <!-- Offre mise en avant avec une classe CSS supplémentaire -->
+      <article class="carte carte-vedette">
+        <h2>Révision complète</h2>
+        <p class="prix">59 €</p>
+        <ul>
+          <li>Contrôle de tout le vélo (30 points)</li>
+          <li>Réglages freins, vitesses, roues</li>
+          <li>Nettoyage et graissage</li>
+          <li>Diagnostic écrit remis au client</li>
+        </ul>
+        <a href="contact.html" class="bouton">Demander un rendez-vous</a>
+      </article>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Atelier Roue Libre - entreprise fictive (projet BTS SIO)</p>
+    <p>
+      <a href="legal.html#mentions">Mentions légales</a> |
+      <a href="legal.html#confidentialite">Politique de confidentialité</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
