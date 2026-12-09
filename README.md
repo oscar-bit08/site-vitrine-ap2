@@ -77,8 +77,8 @@ Mobile (les blocs passent les uns sous les autres) :
 
 ## Technologies
 
-- **HTML5 sémantique** : `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`
-- **CSS3** : Flexbox (en-tête, menu, bandeau d'accueil), CSS Grid (cartes), media query `max-width: 700px`
+- **HTML sémantique** : `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`
+- **CSS** : Flexbox (en-tête, menu, bandeau d'accueil), CSS Grid (cartes), media query `max-width: 700px`
 - **JavaScript** : bandeau d'information RGPD (mémorisé dans le navigateur) et contrôle des champs du formulaire
 
 ## Récupérer et ouvrir le site
