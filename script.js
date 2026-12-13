@@ -135,7 +135,7 @@ if (formulaire !== null) {
 
     if (verifierFormulaire()) {
       // Tout est correct : SIMULATION d'envoi (aucune donnée n'est envoyée à un serveur)
-      zoneSucces.textContent = "✅ Merci ! Votre message a bien été envoyé (simulation). Nous vous répondrons sous 24 h.";
+      zoneSucces.textContent = "Merci ! Votre message a bien été envoyé (simulation). Nous vous répondrons sous 24 h.";
       formulaire.reset();   // On vide tous les champs
     } else {
       // Il reste des erreurs : on efface un éventuel ancien message de succès
