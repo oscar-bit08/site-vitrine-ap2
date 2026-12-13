@@ -1,6 +1,26 @@
-<!-- Logo simple dessiné en SVG : deux roues reliées par un cadre de vélo -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 60" width="120" height="60">
-  <circle cx="25" cy="40" r="16" fill="none" stroke="#ff7043" stroke-width="5"/>
-  <circle cx="95" cy="40" r="16" fill="none" stroke="#ff7043" stroke-width="5"/>
-  <polyline points="25,40 50,15 75,40 95,40 80,12 50,15" fill="none" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+<!-- Logo Atelier Roue Libre : un vélo blanc sur un fond orange aux coins arrondis.
+     Dessin carré : il sert dans l'en-tête ET comme icône d'onglet. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Fond -->
+  <rect width="64" height="64" rx="14" fill="#bf360c"/>
+
+  <!-- Le vélo : le même trait blanc pour tout le dessin. translate le centre dans le carré -->
+  <g fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 -4)">
+    <!-- Roue arrière et roue avant -->
+    <circle cx="17" cy="41" r="11"/>
+    <circle cx="47" cy="41" r="11"/>
+
+    <!-- Cadre : les deux triangles -->
+    <path d="M17 41 L26 28 L30 41 Z"/>
+    <path d="M26 28 L43 28 L30 41"/>
+
+    <!-- Fourche (de la potence jusqu'à la roue avant) et guidon -->
+    <path d="M47 41 L41.5 23.5 Q45 20.5 49 23"/>
+
+    <!-- Tige de selle et selle -->
+    <path d="M26 28 L24.8 23.5 M21.5 23.5 H29"/>
+  </g>
+
+  <!-- Pédalier -->
+  <circle cx="30" cy="37" r="3" fill="#ffffff"/>
 </svg>

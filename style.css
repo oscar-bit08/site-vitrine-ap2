@@ -97,6 +97,12 @@ main {
   margin-top: 0;
 }
 
+/* Photo principale : la moitié de la largeur, avec des coins arrondis */
+.hero img {
+  width: 50%;
+  border-radius: 12px;
+}
+
 /* --- Bouton --- */
 .bouton {
   display: inline-block;
@@ -262,6 +268,11 @@ footer {
 
   .hero h1 {
     font-size: 28px;
+  }
+
+  /* Sur téléphone, la photo prend toute la largeur */
+  .hero img {
+    width: 100%;
   }
 
   /* En-tête : logo et menu centrés l'un sous l'autre */

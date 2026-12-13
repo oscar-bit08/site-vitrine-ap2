@@ -25,7 +25,7 @@ site-vitrine-ap2/
 ├── index.html, services.html, contact.html, legal.html
 ├── style.css      → mise en forme responsive (Flexbox + Grid + media query)
 ├── script.js      → bandeau RGPD + validation du formulaire
-├── images/        → logo et illustration (SVG)
+├── images/        → logo (SVG) et photo de l'accueil (JPG, licence CC0)
 └── docs/
     ├── conformite-rgpd.md   → fiche de conformité RGPD
     ├── audit-seo.md         → audit SEO / accessibilité
@@ -41,7 +41,7 @@ Desktop :
 | [LOGO] Atelier Roue Libre   Accueil Services Contact|
 +-----------------------------------------------------+
 |  TITRE H1                     |                     |
-|  Texte de présentation        |   [ ILLUSTRATION ]  |
+|  Texte de présentation        |   [    PHOTO     ]  |
 |  [ Voir nos services ]        |                     |
 +-----------------------------------------------------+
 |  H2 Pourquoi choisir notre atelier ?                |
@@ -64,7 +64,7 @@ Mobile (les blocs passent les uns sous les autres) :
 | TITRE H1          |
 | Texte             |
 | [Voir nos services]|
-| [ ILLUSTRATION ]  |
+| [    PHOTO     ]  |
 +-------------------+
 | [ Rapide ]        |
 | [ Devis gratuit ] |
@@ -94,8 +94,8 @@ Le bandeau RGPD réapparaît à chaque chargement de page : rien n'est mémoris�
 
 | N° | Scénario | Action | Résultat attendu | Résultat obtenu |
 |----|----------|--------|------------------|-----------------|
-| 1 | Responsive mobile 375 px | Ouvrir l'accueil à 375 px de large | Texte puis illustration, cartes empilées, pas de défilement horizontal | ✅ conforme |
-| 2 | Responsive tablette 768 px | Ouvrir l'accueil à 768 px | Texte et illustration côte à côte, cartes sur 2 colonnes | ✅ conforme |
+| 1 | Responsive mobile 375 px | Ouvrir l'accueil à 375 px de large | Texte puis photo, cartes empilées, pas de défilement horizontal | ✅ conforme |
+| 2 | Responsive tablette 768 px | Ouvrir l'accueil à 768 px | Texte et photo côte à côte, cartes sur 2 colonnes | ✅ conforme |
 | 3 | Responsive bureau 1920 px | Ouvrir l'accueil à 1920 px | Contenu centré (largeur max 1000 px) | ✅ conforme |
 | 4 | Champs vides | Cliquer sur « Envoyer » sans rien remplir | 5 messages d'erreur (nom, e-mail, sujet, message, consentement) | ✅ conforme |
 | 5 | E-mail invalide | Saisir `jean.dupont` | « L'adresse e-mail n'est pas valide » | ✅ conforme |

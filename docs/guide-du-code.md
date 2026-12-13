@@ -36,7 +36,7 @@ SiteVitrine/
 ├── script.js           Bandeau RGPD + validation du formulaire
 ├── images/
 │   ├── logo.svg        Logo (en-tête et icône d'onglet)
-│   └── atelier.svg     Illustration de la page d'accueil
+│   └── velo.jpg        Photo de la page d'accueil (Wikimedia Commons, licence CC0)
 ├── docs/
 │   ├── audit-seo.md        Checklist SEO (le tableau Lighthouse est à remplir par l'utilisateur)
 │   ├── conformite-rgpd.md  Registre des données, base légale, durée de conservation
@@ -95,11 +95,11 @@ Le script est **partagé par toutes les pages**. Le test `if (formulaire !== nul
 | Information RGPD au moment de la collecte | `<p class="info-rgpd">` | `contact.html` 62-66 |
 | Case de consentement, **non cochée par défaut** | `<input type="checkbox" id="consentement">` | `contact.html` 70 |
 | Zone du message de succès | `<p id="message-succes">` | `contact.html` 81 |
-| Mentions légales (éditeur, hébergeur, propriété intellectuelle) | `<section id="mentions">` | `legal.html` 36-62 |
-| Politique de confidentialité RGPD | `<section id="confidentialite">` | `legal.html` 65-110 |
+| Mentions légales (éditeur, hébergeur, propriété intellectuelle) | `<section id="mentions">` | `legal.html` 36-67 |
+| Politique de confidentialité RGPD | `<section id="confidentialite">` | `legal.html` 70-115 |
 | Liens du pied de page vers les deux ancres | `footer` | toutes les pages (ex : `index.html` 79-80) |
 
-### 3.3 Dans `style.css` (273 lignes)
+### 3.3 Dans `style.css` (283 lignes)
 
 | Ce que tu veux modifier | Sélecteur | Ligne |
 |---|---|---|
@@ -109,20 +109,21 @@ Le script est **partagé par toutes les pages**. Le test `if (formulaire !== nul
 | Tailles de titres (40 / 26 / 20 px) | `h1`, `h2`, `h3` | 28, 32, 36 |
 | En-tête, logo, menu | `header`, `.logo`, `nav`, `nav a` | 45, 55, 65, 70 |
 | Bandeau d'accueil (flex : texte à gauche, image à droite) | `.hero` | 88 |
-| Bouton orange | `.bouton`, `.bouton:hover` | 101 et 113 |
-| Grille de cartes (CSS Grid) | `.grille`, `.carte` | 118 et 125 |
-| Carte mise en avant, prix | `.carte-vedette`, `.prix` | 133 et 137 |
-| Formulaire | `form`, `label`, `textarea` | 145, 155, 162 |
-| Champ en erreur (bordure rouge), message d'erreur | `.champ-invalide`, `.erreur` | 171 et 176 |
-| Case à cocher + texte RGPD du formulaire | `.case-a-cocher`, `.info-rgpd` | 182 et 199 |
-| Message de succès | `#message-succes` | 207 |
-| Pages légales (texte lisible) | `.texte-legal` | 213 |
-| Pied de page | `footer` | 218 |
-| Bandeau RGPD fixé en bas de l'écran | `#bandeau-rgpd` | 229-250 |
-| **Responsive** : règles pour écrans de 700 px ou moins | `@media (max-width: 700px)` | 256-272 |
+| Photo principale (moitié de la largeur, coins arrondis) | `.hero img` | 101 |
+| Bouton orange | `.bouton`, `.bouton:hover` | 107 et 119 |
+| Grille de cartes (CSS Grid) | `.grille`, `.carte` | 124 et 131 |
+| Carte mise en avant, prix | `.carte-vedette`, `.prix` | 139 et 143 |
+| Formulaire | `form`, `label`, `textarea` | 151, 161, 168 |
+| Champ en erreur (bordure rouge), message d'erreur | `.champ-invalide`, `.erreur` | 177 et 182 |
+| Case à cocher + texte RGPD du formulaire | `.case-a-cocher`, `.info-rgpd` | 188 et 205 |
+| Message de succès | `#message-succes` | 213 |
+| Pages légales (texte lisible) | `.texte-legal` | 219 |
+| Pied de page | `footer` | 224 |
+| Bandeau RGPD fixé en bas de l'écran | `#bandeau-rgpd` | 235-256 |
+| **Responsive** : règles pour écrans de 700 px ou moins | `@media (max-width: 700px)` | 262-283 |
 
-Détail du responsive (lignes 256-272) : en dessous de 700 px, `.hero` passe en colonne (texte au-dessus,
-image en dessous), le titre `.hero h1` descend à 28 px, et `header` centre logo et menu.
+Détail du responsive (lignes 262-283) : en dessous de 700 px, `.hero` passe en colonne (texte au-dessus,
+image en dessous), le titre `.hero h1` descend à 28 px, la photo `.hero img` prend toute la largeur, et `header` centre logo et menu.
 La grille `.grille` s'adapte seule grâce à `auto-fill` / `minmax`, sans règle supplémentaire.
 
 ---
@@ -152,11 +153,11 @@ il doit être rempli à la main après un audit dans Chrome (F12 > Lighthouse).
 | Minimisation des données | seuls nom, e-mail, sujet et message sont demandés (pas de téléphone) | `contact.html` 40-59 |
 | Information à la collecte | paragraphe : finalité, responsable, durée (1 an), droits | `contact.html` 62-66 |
 | Consentement libre et explicite | case **non pré-cochée**, obligatoire | `contact.html` 70 et `script.js` 117-122 |
-| Pas de cookies de suivi | aucun cookie ni outil d'audience | `legal.html` 91-96 |
-| Aucune donnée enregistrée dans le navigateur | le bandeau réapparaît à chaque chargement de page | `script.js` 13-33 ; `legal.html` 94-95 |
+| Pas de cookies de suivi | aucun cookie ni outil d'audience | `legal.html` 96-101 |
+| Aucune donnée enregistrée dans le navigateur | le bandeau réapparaît à chaque chargement de page | `script.js` 13-33 ; `legal.html` 99-100 |
 | Page légale accessible partout | liens dans le pied de page de chaque page | `footer` |
-| Droits des personnes (accès, rectification, suppression, CNIL) | section « Vos droits » | `legal.html` 98-103 |
-| Honnêteté sur la version de démonstration | section « Version de démonstration » | `legal.html` 105-109 |
+| Droits des personnes (accès, rectification, suppression, CNIL) | section « Vos droits » | `legal.html` 103-108 |
+| Honnêteté sur la version de démonstration | section « Version de démonstration » | `legal.html` 110-114 |
 
 Le registre détaillé (finalité, base légale, durée) est dans `docs/conformite-rgpd.md`.
 
@@ -192,7 +193,7 @@ Si le champ collecte une nouvelle donnée personnelle, mettre à jour `legal.htm
 
 **Revoir le bandeau RGPD** : il suffit de recharger la page (F5), rien n'est mémorisé.
 
-**Changer le point de rupture du responsive** : modifier `700px` à la ligne 256 de `style.css`.
+**Changer le point de rupture du responsive** : modifier `700px` à la ligne 262 de `style.css`.
 
 ---
 
