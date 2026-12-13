@@ -79,7 +79,7 @@ Mobile (les blocs passent les uns sous les autres) :
 
 - **HTML sémantique** : `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`
 - **CSS** : Flexbox (en-tête, menu, bandeau d'accueil), CSS Grid (cartes), media query `max-width: 700px`
-- **JavaScript** : bandeau d'information RGPD (mémorisé dans le navigateur) et contrôle des champs du formulaire
+- **JavaScript** : bandeau d'information RGPD (affiché à chaque chargement de page) et contrôle des champs du formulaire
 
 ## Récupérer et ouvrir le site
 
@@ -88,7 +88,7 @@ git clone https://github.com/oscar-bit08/site-vitrine-ap2.git
 ```
 
 Puis ouvrir `index.html` dans le navigateur (double-clic) : aucun serveur n'est nécessaire.
-Pour réafficher le bandeau RGPD : F12 → *Application* → *Local Storage* → supprimer `bandeauVu`.
+Le bandeau RGPD réapparaît à chaque chargement de page : rien n'est mémorisé dans le navigateur.
 
 ## Jeu d'essai et recette
 
@@ -102,7 +102,7 @@ Pour réafficher le bandeau RGPD : F12 → *Application* → *Local Storage* →
 | 6 | Consentement manquant | Tout remplir correctement sauf la case RGPD | Erreur sur la case, pas d'envoi | ✅ conforme |
 | 7 | Formulaire correct | Tout remplir + cocher la case | Message vert de confirmation (simulation), champs vidés | ✅ conforme |
 | 8 | Liens internes | Tester tous les liens du menu et du pied de page sur les 4 pages | Aucun lien mort, ancres `#mentions` et `#confidentialite` trouvées | ✅ conforme (33 liens testés) |
-| 9 | Bandeau RGPD | Cliquer sur « J'ai compris » puis changer de page | Le bandeau ne réapparaît plus | ✅ conforme |
+| 9 | Bandeau RGPD | Cliquer sur « J'ai compris » puis recharger la page | Le bandeau se ferme, puis réapparaît au rechargement | ✅ conforme |
 
 Captures d'écran : dossier [docs/captures](docs/captures).
 

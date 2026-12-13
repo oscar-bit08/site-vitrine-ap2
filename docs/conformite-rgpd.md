@@ -11,7 +11,7 @@ Site : Atelier Roue Libre (entreprise fictive, projet BTS SIO).
 | Information au moment de la collecte | Encadré RGPD juste au-dessus du bouton « Envoyer » | `contact.html` |
 | Durée de conservation | 1 an après le dernier échange (indiquée dans l'encadré et la politique) | `legal.html#confidentialite` |
 | Droits des personnes | Accès, rectification, suppression sur demande + réclamation CNIL | `legal.html#confidentialite` |
-| Cookies / traceurs | Aucun cookie publicitaire ni mesure d'audience. Seul le choix du bandeau est mémorisé (stockage local) | bandeau en bas de page, `script.js` |
+| Cookies / traceurs | Aucun cookie publicitaire ni mesure d'audience. Rien n'est enregistré dans le navigateur : le bandeau s'affiche à chaque chargement de page | bandeau en bas de page, `script.js` |
 | Accès aux pages légales | Liens dans le pied de page de toutes les pages | pied de page |
 
 ## Limites de cette version

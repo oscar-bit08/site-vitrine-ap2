@@ -1,7 +1,7 @@
 // =========================================================
 // SITE VITRINE - script.js
 // Ce fichier est chargé sur TOUTES les pages. Il fait 2 choses :
-//   1. Afficher le bandeau d'information RGPD (une seule fois)
+//   1. Afficher le bandeau d'information RGPD (à chaque chargement de page)
 //   2. Vérifier le formulaire de contact (seulement sur contact.html)
 // =========================================================
 
@@ -11,11 +11,7 @@
 // ---------------------------------------------------------
 
 function afficherBandeauRGPD() {
-  // localStorage = petite mémoire du navigateur qui reste après fermeture de la page.
-  // Si l'utilisateur a déjà cliqué sur "J'ai compris", on n'affiche plus le bandeau.
-  if (localStorage.getItem("bandeauVu") === "oui") {
-    return;   // On sort de la fonction : rien à faire
-  }
+  // On ne mémorise rien : le bandeau réapparaît à chaque chargement de page.
 
   // On crée une nouvelle balise <div> pour le bandeau
   const bandeau = document.createElement("div");
@@ -30,9 +26,8 @@ function afficherBandeauRGPD() {
   // On ajoute le bandeau à la fin de la page
   document.body.appendChild(bandeau);
 
-  // Quand on clique sur le bouton : on mémorise le choix et on retire le bandeau
+  // Quand on clique sur le bouton : on retire le bandeau (jusqu'au prochain chargement)
   document.getElementById("bouton-bandeau").addEventListener("click", function () {
-    localStorage.setItem("bandeauVu", "oui");
     bandeau.remove();
   });
 }
