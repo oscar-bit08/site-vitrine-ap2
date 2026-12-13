@@ -86,12 +86,12 @@ function verifierFormulaire() {
 
   // --- E-mail : obligatoire et au bon format ---
   // Expression régulière simple : du texte, un @, du texte, un point, du texte
-  const formatEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  const formatEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/; // a développer
   if (email === "") {
     afficherErreur("email", "Veuillez indiquer votre adresse e-mail.");
     formulaireValide = false;
-  } else if (!formatEmail.test(email)) {
-    afficherErreur("email", "L'adresse e-mail n'est pas valide (exemple : nom@domaine.fr).");
+  } else if (!formatEmail.test(email)) { // a dévelloper
+    afficherErreur("email", "L'adresse e-mail n'est pas valide (exemple : nom@domaine.com).");
     formulaireValide = false;
   } else {
     afficherErreur("email", "");
