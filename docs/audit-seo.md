@@ -14,14 +14,23 @@
 | Liens internes valides | ✅ 33 liens testés, aucun lien mort |
 | Contraste texte / fond | Texte gris foncé `#263238` sur fond clair, boutons orange foncé `#bf360c` avec texte blanc |
 
-## Rapport Lighthouse (à compléter)
+## Rapport Lighthouse
 
-À faire avec Chrome ou Edge : ouvrir une page, F12 → onglet *Lighthouse* → *Analyze page load*, puis noter
-les scores et enregistrer la capture dans `docs/captures/`.
+Audit du 13 décembre 2026, avec Chrome en mode mobile (le réglage par défaut), sur le site servi
+par un serveur local. Scores sur 100 :
 
-| Page | Performance | Accessibilité | Bonnes pratiques | SEO |
-|------|-------------|---------------|------------------|-----|
-| index.html | | | | |
-| services.html | | | | |
-| contact.html | | | | |
-| legal.html | | | | |
+| Page | Performance | Accessibilité | Bonnes pratiques | SEO | Rapport complet |
+|------|-------------|---------------|------------------|-----|-----------------|
+| index.html | 98 | 100 | 100 | 100 | [lighthouse/index.html](lighthouse/index.html) |
+| services.html | 100 | 100 | 100 | 100 | [lighthouse/services.html](lighthouse/services.html) |
+| contact.html | 100 | 100 | 100 | 100 | [lighthouse/contact.html](lighthouse/contact.html) |
+| legal.html | 100 | 100 | 100 | 100 | [lighthouse/legal.html](lighthouse/legal.html) |
+
+Pour lire un rapport complet, télécharger le fichier et l'ouvrir dans un navigateur.
+
+**Pistes d'amélioration signalées par Lighthouse :**
+- alléger la photo d'accueil `images/velo.jpg` (environ 215 Kio économisables) ;
+- réduire (« minifier ») le CSS et le JavaScript : non fait, pour garder un code lisible et commenté.
+
+**Pour refaire l'audit :** ouvrir une page avec Chrome ou Edge, F12 → onglet *Lighthouse* →
+*Analyze page load*. Le score de performance peut varier un peu d'un essai à l'autre.

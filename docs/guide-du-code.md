@@ -38,7 +38,8 @@ SiteVitrine/
 │   ├── logo.svg        Logo (en-tête et icône d'onglet)
 │   └── velo.jpg        Photo de la page d'accueil (Wikimedia Commons, licence CC0)
 ├── docs/
-│   ├── audit-seo.md        Checklist SEO (le tableau Lighthouse est à remplir par l'utilisateur)
+│   ├── audit-seo.md        Checklist SEO et scores Lighthouse
+│   ├── lighthouse/           Rapports Lighthouse des 4 pages
 │   ├── conformite-rgpd.md  Registre des données, base légale, durée de conservation
 │   ├── captures/           Captures responsive (375, 768 et 1920 px)
 │   └── guide-du-code.md    Ce fichier
@@ -141,8 +142,8 @@ La grille `.grille` s'adapte seule grâce à `auto-fill` / `minmax`, sans règle
 | Liens internes explicites (menu, boutons, pied de page) | toutes les pages |
 | Langue déclarée | `lang="fr"` |
 
-La checklist complète est dans `docs/audit-seo.md`. Le **tableau des scores Lighthouse est vide** :
-il doit être rempli à la main après un audit dans Chrome (F12 > Lighthouse).
+La checklist complète et les scores Lighthouse sont dans `docs/audit-seo.md` (audit en mode mobile, sur un serveur
+local) : performance 98 à 100, accessibilité, bonnes pratiques et SEO à 100. Les rapports sont dans `docs/lighthouse/`.
 
 ---
 
@@ -217,5 +218,5 @@ puis ouvrir <http://localhost:8000>.
 - **Formulaire simulé** : pas de serveur, donc rien n'est stocké ni envoyé. Un vrai site demanderait un back-end
   (ou un service de formulaires) et une adaptation du registre RGPD.
 - **Pas de `robots.txt` ni de `sitemap.xml`** : le projet n'est pas mis en ligne, ils n'auraient aucun effet.
-- **Pas d'audit Lighthouse enregistré** : à effectuer et à reporter dans `docs/audit-seo.md`.
+- **Audit Lighthouse fait en local** : les temps de chargement ne sont pas ceux d'un vrai hébergement.
 - **Hébergement** : aucun site en ligne, le code est seulement sur GitHub.

@@ -29,6 +29,7 @@ site-vitrine-ap2/
 └── docs/
     ├── conformite-rgpd.md   → fiche de conformité RGPD
     ├── audit-seo.md         → audit SEO / accessibilité
+    ├── lighthouse/          → rapports Lighthouse des 4 pages
     └── captures/            → captures d'écran des tests responsive
 ```
 
@@ -109,7 +110,7 @@ Captures d'écran : dossier [docs/captures](docs/captures).
 ## Audit
 
 - [docs/conformite-rgpd.md](docs/conformite-rgpd.md) : fiche de conformité RGPD
-- [docs/audit-seo.md](docs/audit-seo.md) : audit SEO et accessibilité (scores Lighthouse à compléter)
+- [docs/audit-seo.md](docs/audit-seo.md) : audit SEO et accessibilité, avec les scores Lighthouse (rapports dans [docs/lighthouse](docs/lighthouse))
 
 ## Notice de maintenance
 
